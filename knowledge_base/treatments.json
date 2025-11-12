@@ -1,0 +1,94 @@
+{
+    "Tomato Early Blight": {
+        "chemical": "Spray Mancozeb 75% WP or Chlorothalonil once every 7 days.",
+        "organic": "Use neem oil (3%) spray or garlic extract.",
+        "prevention": "Avoid overhead watering, remove infected leaves, maintain proper spacing."
+    },
+    "Tomato Late Blight": {
+        "chemical": "Apply Copper Oxychloride or Metalaxyl-MZ fungicide.",
+        "organic": "Use baking soda + vegetable oil spray every 4 days.",
+        "prevention": "Improve air circulation and avoid water stagnation on leaves."
+    },
+    "Tomato Bacterial Spot": {
+        "chemical": "Spray Copper hydroxide or Copper oxychloride formulations.",
+        "organic": "Use neem oil or compost tea spray.",
+        "prevention": "Avoid touching wet leaves, sanitize tools, use resistant varieties."
+    },
+    "Tomato Healthy": {
+        "chemical": "No chemical treatment needed.",
+        "organic": "Regular neem spray to prevent insects.",
+        "prevention": "Provide balanced nutrients and proper sunlight."
+    },
+
+    "Cauliflower Black Rot": {
+        "chemical": "Use Streptocycline + Copper oxychloride mix at early symptoms.",
+        "organic": "Apply neem oil and use cow dung diluted spray.",
+        "prevention": "Use disease-free seeds, ensure good drainage, avoid overhead irrigation."
+    },
+    "Cauliflower Healthy": {
+        "chemical": "No treatment required.",
+        "organic": "Maintain soil health with compost.",
+        "prevention": "Use well-spaced planting and monitor for early symptoms."
+    },
+
+    "Brinjal Leaf Spot": {
+        "chemical": "Spray Mancozeb or Carbendazim at 10-day intervals.",
+        "organic": "Use neem seed kernel extract (NSKE 5%).",
+        "prevention": "Rotate crops and avoid infected seed material."
+    },
+    "Brinjal Healthy": {
+        "chemical": "No chemical treatment required.",
+        "organic": "Spray neem oil regularly to prevent pest attack.",
+        "prevention": "Ensure proper sunlight and soil aeration."
+    },
+
+    "Chili Leaf Curl Virus": {
+        "chemical": "Use Imidacloprid or Thiamethoxam to control whiteflies.",
+        "organic": "Spray neem oil 3% to reduce whitefly population.",
+        "prevention": "Use virus-free seedlings, install yellow sticky traps."
+    },
+    "Chili Healthy": {
+        "chemical": "No chemicals needed.",
+        "organic": "Use neem oil to prevent early pests.",
+        "prevention": "Monitor for whiteflies and maintain healthy soil."
+    },
+
+    "Cotton Leaf Curl Virus": {
+        "chemical": "Apply systemic insecticides like Imidacloprid to control vector (whitefly).",
+        "organic": "Use neem oil and introduce ladybird beetles.",
+        "prevention": "Use resistant cotton varieties and remove infected plants."
+    },
+    "Cotton Healthy": {
+        "chemical": "No chemical treatment required.",
+        "organic": "Use periodic neem spray.",
+        "prevention": "Avoid waterlogging and maintain field hygiene."
+    },
+
+    "Tea Blister Blight": {
+        "chemical": "Spray Copper oxychloride or Hexaconazole.",
+        "organic": "Use neem oil and maintain proper pruning.",
+        "prevention": "Provide good ventilation and avoid dense canopy."
+    },
+
+    "Coffee Healthy": {
+        "chemical": "No chemicals required.",
+        "organic": "Use compost and neem cake for enhanced soil health.",
+        "prevention": "Maintain proper shade and moisture management."
+    },
+
+    "Sugarcane Red Rot": {
+        "chemical": "Use Carbendazim for treating sets before planting.",
+        "organic": "Apply Trichoderma viride to soil.",
+        "prevention": "Use resistant varieties, rotate crops, and avoid water stagnation."
+    },
+    "Sugarcane Smut": {
+        "chemical": "Treat sets with hot water (50°C for 30 min) or Carbendazim.",
+        "organic": "Apply Trichoderma bio-control agent around soil.",
+        "prevention": "Remove smut-whips early and use certified disease-free sets."
+    },
+    "Sugarcane Healthy": {
+        "chemical": "No treatment required.",
+        "organic": "Add organic manure and biofertilizers.",
+        "prevention": "Maintain periodic irrigation and monitor for early disease symptoms."
+    }
+}

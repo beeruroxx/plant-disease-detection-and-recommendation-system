@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Disease Detection</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #e8f5e9;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 450px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #2e7d32;
+            font-size: 26px;
+        }
+
+        input[type="file"] {
+            padding: 12px;
+            border-radius: 8px;
+            border: 1.5px solid #c8e6c9;
+            width: 100%;
+            margin-bottom: 15px;
+            background: #f1f8e9;
+            cursor: pointer;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            color: white;
+            background: #43a047;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #2e7d32;
+        }
+
+        .result-box {
+            margin-top: 25px;
+            padding: 20px;
+            background: #f1f8e9;
+            border-radius: 10px;
+        }
+
+        img {
+            margin-top: 15px;
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .label {
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>🌿 Plant Disease Detection</h2>
+
+        <form action="/predict" method="post" enctype="multipart/form-data">
+            <input type="file" name="image" accept="image/*" required>
+            <button type="submit">🔍 Detect Disease</button>
+        </form>
+
+        {% if uploaded_image %}
+        <div class="result-box">
+            <div class="label">Uploaded Leaf Image</div>
+            <img src="{{ uploaded_image }}" alt="Uploaded Image">
+        </div>
+        {% endif %}
+
+        {% if disease %}
+        <div class="result-box">
+            <div class="label">Predicted Disease:</div>
+            <p>{{ disease }}</p>
+
+            <div class="label">Confidence:</div>
+            <p>{{ confidence }}%</p>
+
+            <div class="label">Treatment Suggestions:</div>
+            <p><b>Chemical:</b> {{ treatment.chemical }}</p>
+            <p><b>Organic:</b> {{ treatment.organic }}</p>
+            <p><b>Prevention:</b> {{ treatment.prevention }}</p>
+        </div>
+        {% endif %}
+
+    </div>
+
+</body>
+</html>
